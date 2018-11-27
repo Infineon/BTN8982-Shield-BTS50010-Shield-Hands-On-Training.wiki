@@ -1,4 +1,4 @@
-* [BTN8982 Shield Project](#BTN8982) 
+* [BTN8982 Shield Project](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/Agenda-and-Safety-Instructions) 
 * [Hardware Overview](#HardwareOverview)
   * [XMC1100 Boot Kit Pin Descriptions](#XMC1100)
   * [BTN8982 Shield Overview](#BTN8982Shield)

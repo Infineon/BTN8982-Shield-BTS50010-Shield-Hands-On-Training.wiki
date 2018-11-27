@@ -19,11 +19,11 @@ You take full responsibility if you choose to put anything on the end of the mot
 * [Arduino Blinky Bulb Demonstration](#BlinkyBulb)
 * [DAVE4 CE Project](#DAVE4CE)
 
-### BTN8982 Shield Project
 <a name="BTN8982"></a>
+### BTN8982 Shield Project
 
-#### Hardware Overview
 <a name="HardwareOverview"></a>
+#### Hardware Overview
 
 * XMC1100 Boot Kit
 * BTN8982 Arduino Shield
@@ -41,26 +41,26 @@ You take full responsibility if you choose to put anything on the end of the mot
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/Hardware%20Overview.png" width=500>
 
-##### XMC1100 Boot Kit Pin Descriptions
 <a name="XMC1100"></a>
+##### XMC1100 Boot Kit Pin Descriptions
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/XMC1100%20Boot%20Kit%20Pin%20Descriptions.jpg" width=700>
 
-##### BTN8982 Shield Overview
 <a name="BTN8982Shield"></a>
+##### BTN8982 Shield Overview
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/BTN8982%20Shield%20Overview.png" width=500>
 
-##### BTN8982 Shield Pin Descriptions
 <a name="BTN8982Pin"></a>
+##### BTN8982 Shield Pin Descriptions
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/BTN8982%20Shield%20Pin%20Descriptions.png" width=600>
 
-#### Arduino Bi-directional Motor Control Demonstration
 <a name="MotorControl"></a>
+#### Arduino Bi-directional Motor Control Demonstration
 
-##### Arduino UI Setup
 <a name="UISetup"></a>
+##### Arduino UI Setup
 
 * Install Arduino per Arduino Website instructions
 * Install XMC for Arduino per XMC Github instructions 
@@ -105,8 +105,8 @@ You take full responsibility if you choose to put anything on the end of the mot
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/Bi-directional%20Arduino%20Code.png" width=600>
 
-#### DAVE4 CE Project
 <a name="DAVE4"></a>
+#### DAVE4 CE Project
 
 ##### Launch DAVE 4 – Assign a workspace
 
@@ -147,8 +147,8 @@ You take full responsibility if you choose to put anything on the end of the mot
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/Truth%20Table_complete.png" width=500>
 
-##### We have options…
 <a name="options"></a>
+##### We have options…
 
 * Option 1: PWM all four signals 
   * Most flexible but it is basically setting up the same DAVE App 4 times
@@ -220,8 +220,8 @@ You take full responsibility if you choose to put anything on the end of the mot
 
 ![Setup ADC App_rearranged](https://github.com/Infineon/Assets/blob/master/Pictures/Setup%20ADC%20App_rearranged.png)
 
-##### Let’s write some code
 <a name="twoblocks"></a>
+##### Let’s write some code
 
 * What do we need... not a lot since we will use uC-Probe to control the system
 * Some global variables for PWM duty cycle and to store ADC readings 
@@ -271,8 +271,8 @@ You take full responsibility if you choose to put anything on the end of the mot
 
 ![Debug Perspective.2](https://github.com/Infineon/Assets/blob/master/Pictures/Debug%20Perspective.2.png)
 
-##### Setup uC_Probe
 <a name="uCProbe"></a>
+##### Setup uC_Probe
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/Setup%20uC_Probe.2.png" width=700>
 
@@ -336,8 +336,8 @@ You take full responsibility if you choose to put anything on the end of the mot
 * Currently code just continuously makes IS_1 ADC conversion and is displaying in uC-Probe…
 * Note if you run in reverse (PWM IN_2) the HSS_1 never goes high and IS_1 signal is steady = offset
 
-##### How can we make our code smarter???
 <a name="smarterCode"></a>
+##### How can we make our code smarter???
 
 * Let´s try to trigger the ADC when IN_1 is High during the PWM 
 * Good thing we used the PWM_CCU4 App for IN_1 signal, as it seems to be a little more feature rich than the PWM App
@@ -368,11 +368,11 @@ You take full responsibility if you choose to put anything on the end of the mot
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/Generate%20Code%20and%20Build.png" width=600>
 
-### BTS50010 Shield Project
 <a name="BTS50010"></a>
+### BTS50010 Shield Project
 
-#### Hardware Overview 
 <a name="HardwareOverview2"></a>
+#### Hardware Overview 
 
 * XMC1100 Boot Kit
 * BTS50010 Arduino Shield 
@@ -390,26 +390,26 @@ You take full responsibility if you choose to put anything on the end of the mot
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/Hardware%20Overview%20BTS50010.png" width=500>
 
-##### XMC1100 Boot Kit Pin Discriptions 
 <a name="XMC11002"></a>
+##### XMC1100 Boot Kit Pin Discriptions 
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/XMC1100%20Boot%20Kit%20Pin%20Descriptions.jpg" width=700>
 
-##### BTS50010 Shield Overview
 <a name="BTS50010Shield"></a>
+##### BTS50010 Shield Overview
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/BTS%2050010%20Shield%20Overview.png" width=500>
 
-##### BTS50010 Pin Descriptions 
 <a name="BTS50010Pin"></a>
+##### BTS50010 Pin Descriptions 
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/BTS50010%20Pin%20Descriptions.png" width=600>
 
-#### Arduino Blinky Bulb Demonstration
 <a name="BlinkyBulb"></a>
+#### Arduino Blinky Bulb Demonstration
 
-##### Arduino Blinky Bulb Demo
 <a name="BlinkyBulbDemo"></a>
+##### Arduino Blinky Bulb Demo
 
 * Open Blinky Bulb Demo Sketch 
   * [your path]\Avnet FAE Training 10-10-2018\Arduino Workspace\bts50010 Shield Sketches\BTS500010_Automotive_Bulb
@@ -429,14 +429,14 @@ You take full responsibility if you choose to put anything on the end of the mot
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/Blinky%20Bulb%20Code.png" weidth=300>
 
-#### DAVE4 CE Project
 <a name="DAVE4CE"></a>
+#### DAVE4 CE Project
 
-##### BTS50010 Shield DAVE Project
 <a name="BTS50010DAVE"></a>
+##### BTS50010 Shield DAVE Project
 
-* Exercise 1:
 <a name="Exercise1"></a>
+* Exercise 1:
 
   * Create new DAVE CE Project 
   * Target XMC1100 Boot Kit w/BTS50010 Shield
@@ -447,8 +447,8 @@ You take full responsibility if you choose to put anything on the end of the mot
 * Hint 1: PROFET PWM max speed is 100Hz; for bulb, shoot for on/off time in seconds range 
 * Hint 2: or use systimer 
 
-##### Exercise 1 (Cheat Sheet)
 <a name="Exercise1CS"></a>
+##### Exercise 1 (Cheat Sheet)
 
 * Create new DAVE CE Project 
 * Drop DIGITAL_IO App
@@ -470,8 +470,8 @@ You take full responsibility if you choose to put anything on the end of the mot
   * Drag light_switch variable to widget 
   * Should be good to go
 
-##### Exercise 2 (Cheat Sheet)
 <a name="Exercise2"></a>
+##### Exercise 2 (Cheat Sheet)
 
 * Create new DAVE CE Project 
 * Drop PWM App
@@ -486,8 +486,8 @@ You take full responsibility if you choose to put anything on the end of the mot
 * Generate DAVE Code then compile your Code then run debugger 
 * Bulb should be blinking; but fast
 
-##### Exercise 3 (Cheat Sheet)
 <a name="Exercise3"></a>
+##### Exercise 3 (Cheat Sheet)
 
 * Setup DIGIT_IO pin as in the other examples 
 * Use SYSTIMER to create a 1 or 2 second timer

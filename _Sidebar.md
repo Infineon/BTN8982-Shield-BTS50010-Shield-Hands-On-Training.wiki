@@ -17,7 +17,7 @@
   * [BTS50010 Pin Descriptions](#BTS50010Pin)
 * [Arduino Blinky Bulb Demonstration](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-Arduino-Blinky-Bulb-Demonstration)
   * [Arduino Blinky Bulb Demo](#BlinkyBulbDemo)
-* [DAVE4 CE Project](#DAVE4CE)
+* [DAVE4 CE Project](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-DAVE4-CE-Project)
   * [BTS50010 Shield DAVE Project](#BTS50010DAVE)
   * [Exercises](#Exercise1)
   * [Exercise 1 (Cheat Sheet)](#Exercise1CS)

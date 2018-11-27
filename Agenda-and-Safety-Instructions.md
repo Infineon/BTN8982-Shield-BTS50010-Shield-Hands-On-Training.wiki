@@ -15,7 +15,9 @@ BTN8982 Shield Project
 * [Hardware Overview](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-Hardware-Overview)
 * [Arduino Bi-directional Motor Control Demonstration](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project-:-Arduino-Bi-directional-Motor-Control-Demonstration)
 * [DAVE4 CE Project](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project-:-Arduino-Bi-directional-Motor-Control-Demonstration)
+
 BTS50010 Shield Project
+
 * [Hardware Overview](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-Hardware-Overview#HardwareOverview2)
 * [Arduino Blinky Bulb Demonstration](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-Arduino-Blinky-Bulb-Demonstration)
 * [DAVE4 CE Project](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-DAVE4-CE-Project)

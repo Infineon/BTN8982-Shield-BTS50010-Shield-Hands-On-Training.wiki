@@ -15,7 +15,7 @@
   * [XMC1100 Boot Kit Pin Descriptions](#XMC11002)
   * [BTS50010 Shield Overview](#BTS50010Shield)
   * [BTS50010 Pin Descriptions](#BTS50010Pin)
-* [Arduino Blinky Bulb Demonstration](#BlinkyBulb)
+* [Arduino Blinky Bulb Demonstration](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-Arduino-Blinky-Bulb-Demonstration)
   * [Arduino Blinky Bulb Demo](#BlinkyBulbDemo)
 * [DAVE4 CE Project](#DAVE4CE)
   * [BTS50010 Shield DAVE Project](#BTS50010DAVE)

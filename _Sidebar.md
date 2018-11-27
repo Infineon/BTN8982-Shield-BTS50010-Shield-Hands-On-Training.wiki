@@ -10,7 +10,7 @@
   * [Two blocks of code](#twoblocks)
   * [Setup uC_Probe](#uCProbe)
   * [Make the code smarter](#smarterCode)
-* [BTS50010 Shield Project](#BTS50010)
+* [BTS50010 Shield Project](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-Hardware-Overview)
 * [Hardware Overview](#HardwareOverview2)
   * [XMC1100 Boot Kit Pin Descriptions](#XMC11002)
   * [BTS50010 Shield Overview](#BTS50010Shield)

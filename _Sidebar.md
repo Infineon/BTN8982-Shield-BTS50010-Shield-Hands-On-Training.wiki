@@ -1,4 +1,5 @@
 * [Agenda and Safety Instructions](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/Agenda-and-Safety-Instructions) 
+BTN8982 Shield Project
 * [Hardware Overview](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-Hardware-Overview)
   * [XMC1100 Boot Kit Pin Descriptions](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-Hardware-Overview#XMC1100)
   * [BTN8982 Shield Overview](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-Hardware-Overview#BTN8982Shield)
@@ -10,7 +11,7 @@
   * [Two blocks of code](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-DAVE4-CE-Project#twoblocks)
   * [Setup uC_Probe](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-DAVE4-CE-Project#uCProbe)
   * [Make the code smarter](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-DAVE4-CE-Project#smarterCode)
-* [BTS50010 Shield Project](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-Hardware-Overview)
+BTS50010 Shield Project
 * [Hardware Overview](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-Hardware-Overview#HardwareOverview2)
   * [XMC1100 Boot Kit Pin Descriptions](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-Hardware-Overview#XMC11002)
   * [BTS50010 Shield Overview](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTS50010-Shield-Project:-Hardware-Overview#BTS50010Shield)

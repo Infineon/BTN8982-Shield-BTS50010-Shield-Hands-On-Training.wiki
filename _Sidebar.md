@@ -19,6 +19,7 @@
   * [Arduino Blinky Bulb Demo](#BlinkyBulbDemo)
 * [DAVE4 CE Project](#DAVE4CE)
   * [BTS50010 Shield DAVE Project](#BTS50010DAVE)
-  * [Exercise 1 (Cheat Sheet)](#Exercise1)
+  * [Exercises](#Exercise1)
+  * [Exercise 1 (Cheat Sheet)](#Exercise1CS)
   * [Exercise 2 (Cheat Sheet)](#Exercise2)
   * [Exercise 3 (Cheat Sheet)](#Exercise3)

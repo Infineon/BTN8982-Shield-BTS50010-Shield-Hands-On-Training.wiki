@@ -1,4 +1,4 @@
-* [BTN8982 Shield Project](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/Agenda-and-Safety-Instructions) 
+* [Agenda and Safety Instructions](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/Agenda-and-Safety-Instructions) 
 * [Hardware Overview](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-Hardware-Overview)
   * [XMC1100 Boot Kit Pin Descriptions](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-Hardware-Overview#XMC1100)
   * [BTN8982 Shield Overview](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-Hardware-Overview#BTN8982Shield)

@@ -5,7 +5,7 @@
   * [BTN8982 Shield Pin Descriptions](#BTN8982Pin)
 * [Arduino Bi-directional Motor Control Demonstration](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project-:-Arduino-Bi-directional-Motor-Control-Demonstration)
   * [Arduino UI Setup](#UISetup)
-* [DAVE4 CE Project](#DAVE4)
+* [DAVE4 CE Project](https://github.com/Infineon/BTN8982-Shield-BTS50010-Shield-Hands-On-Training/wiki/BTN8982-Shield-Project:-DAVE4-CE-Project)
   * [Different options](#options)
   * [Two blocks of code](#twoblocks)
   * [Setup uC_Probe](#uCProbe)
